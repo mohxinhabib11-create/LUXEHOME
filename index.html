@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="VELOUR - Premium Fashion Brand. Discover bold and sustainable fashion."/>
+<title>VELOUR — Fashion</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+:root{
+--black:#0a0a0a;
+--white:#faf9f6;
+--red:#e63030;
+--yellow:#f5c518;
+--green:#2d7a4f;
+--cream:#f9f4ec;
+}
+
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--black);}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:1rem 2rem;
+background:var(--black);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.nav-logo{
+font-family:'Playfair Display',serif;
+color:var(--yellow);
+letter-spacing:5px;
+}
+
+.nav-links{
+display:flex;
+gap:1.5rem;
+list-style:none;
+}
+
+.nav-links a{
+color:#fff;
+text-decoration:none;
+font-size:.8rem;
+}
+
+.nav-links a:hover{color:var(--yellow);}
+
+.nav-cta{
+background:var(--red);
+color:#fff;
+border:none;
+padding:.5rem 1.2rem;
+cursor:pointer;
+}
+
+/* HERO */
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+min-height:90vh;
+}
+
+.hero-left{
+background:var(--black);
+color:#fff;
+padding:3rem;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero-title{
+font-family:'Playfair Display',serif;
+font-size:clamp(2.5rem,5vw,5rem);
+}
+
+.hero-title em{color:var(--red);}
+
+.hero-desc{color:#aaa;margin:1rem 0;}
+
+.btn-primary{
+background:var(--red);
+color:#fff;
+border:none;
+padding:.8rem 1.5rem;
+cursor:pointer;
+}
+
+.btn-outline{
+border:1px solid #555;
+background:transparent;
+color:#fff;
+padding:.8rem 1.5rem;
+cursor:pointer;
+}
+
+.hero-right{
+background:var(--red);
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* PRODUCTS */
+.products{
+padding:4rem 2rem;
+background:var(--cream);
+}
+
+.prod-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:1.5rem;
+}
+
+.prod-card{
+background:#fff;
+padding:1rem;
+transition:.3s;
+}
+
+.prod-card:hover{transform:translateY(-5px);}
+
+/* FOOTER */
+footer{
+background:var(--black);
+color:#aaa;
+padding:2rem;
+text-align:center;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero{grid-template-columns:1fr;}
+.nav-links{display:none;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<span class="nav-logo">VELOUR</span>
+<ul class="nav-links">
+<li><a href="#">Shop</a></li>
+<li><a href="#">New</a></li>
+<li><a href="#">About</a></li>
+</ul>
+<button class="nav-cta">Shop</button>
+</nav>
+
+<section class="hero">
+<div class="hero-left">
+<h1 class="hero-title">Wear Your <em>Story</em></h1>
+<p class="hero-desc">Premium fashion for bold personalities.</p>
+<button class="btn-primary">Shop Now</button>
+</div>
+
+<div class="hero-right">
+<h2 style="color:white;">VELOUR 2026</h2>
+</div>
+</section>
+
+<section class="products">
+<h2>Featured</h2>
+
+<div class="prod-grid">
+<div class="prod-card">
+<h3>Blazer</h3>
+<p>$189</p>
+</div>
+
+<div class="prod-card">
+<h3>Dress</h3>
+<p>$129</p>
+</div>
+
+<div class="prod-card">
+<h3>Sneakers</h3>
+<p>$95</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 VELOUR</p>
+</footer>
+
+</body>
+</html>
